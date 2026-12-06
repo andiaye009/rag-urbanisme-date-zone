@@ -1,0 +1,8 @@
+{
+  "_note": "SYNTHETIC municipality used only to test the pipeline end to end. Replace with the two real plan versions of the chosen municipality (Geoportail de l'urbanisme).",
+  "municipality": "Commune-Exemple (synthetic)",
+  "plans": [
+    {"plan_id": "PLU_2015", "approved": "2015-06-01"},
+    {"plan_id": "PLU_2022", "approved": "2022-09-15"}
+  ]
+}

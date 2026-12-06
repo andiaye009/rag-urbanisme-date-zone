@@ -1,0 +1,470 @@
+[
+ {
+  "qid": "N01",
+  "family": "national",
+  "parcel": "P01",
+  "date": "2016-06-01",
+  "text": "Au-delà de quelle surface une personne physique doit-elle recourir à un architecte pour un permis de construire déposé le 2016-06-01 ? (parcelle P01)",
+  "article_key": "R.431-2",
+  "expected_ids": [
+   "NAT:R431-2@2012-03-01"
+  ],
+  "expected_value": 170,
+  "zone_changed": null
+ },
+ {
+  "qid": "N02",
+  "family": "national",
+  "parcel": "P02",
+  "date": "2016-12-01",
+  "text": "Au-delà de quelle surface une personne physique doit-elle recourir à un architecte pour un permis de construire déposé le 2016-12-01 ? (parcelle P02)",
+  "article_key": "R.431-2",
+  "expected_ids": [
+   "NAT:R431-2@2012-03-01"
+  ],
+  "expected_value": 170,
+  "zone_changed": null
+ },
+ {
+  "qid": "N03",
+  "family": "national",
+  "parcel": "P03",
+  "date": "2017-06-01",
+  "text": "Au-delà de quelle surface une personne physique doit-elle recourir à un architecte pour un permis de construire déposé le 2017-06-01 ? (parcelle P03)",
+  "article_key": "R.431-2",
+  "expected_ids": [
+   "NAT:R431-2@2017-03-01"
+  ],
+  "expected_value": 150,
+  "zone_changed": null
+ },
+ {
+  "qid": "N04",
+  "family": "national",
+  "parcel": "P04",
+  "date": "2018-01-15",
+  "text": "Au-delà de quelle surface une personne physique doit-elle recourir à un architecte pour un permis de construire déposé le 2018-01-15 ? (parcelle P04)",
+  "article_key": "R.431-2",
+  "expected_ids": [
+   "NAT:R431-2@2017-03-01"
+  ],
+  "expected_value": 150,
+  "zone_changed": null
+ },
+ {
+  "qid": "L01",
+  "family": "local",
+  "parcel": "P01",
+  "date": "2020-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P01, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2015:UA:hauteur"
+  ],
+  "expected_value": 12,
+  "zone_changed": false
+ },
+ {
+  "qid": "L02",
+  "family": "local",
+  "parcel": "P01",
+  "date": "2020-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P01, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2015:UA:emprise"
+  ],
+  "expected_value": 80,
+  "zone_changed": false
+ },
+ {
+  "qid": "L03",
+  "family": "local",
+  "parcel": "P01",
+  "date": "2023-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P01, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2022:UA:hauteur"
+  ],
+  "expected_value": 15,
+  "zone_changed": false
+ },
+ {
+  "qid": "L04",
+  "family": "local",
+  "parcel": "P01",
+  "date": "2023-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P01, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2022:UA:emprise"
+  ],
+  "expected_value": 80,
+  "zone_changed": false
+ },
+ {
+  "qid": "L05",
+  "family": "local",
+  "parcel": "P02",
+  "date": "2020-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P02, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2015:UB:hauteur"
+  ],
+  "expected_value": 9,
+  "zone_changed": false
+ },
+ {
+  "qid": "L06",
+  "family": "local",
+  "parcel": "P02",
+  "date": "2020-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P02, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2015:UB:emprise"
+  ],
+  "expected_value": 50,
+  "zone_changed": false
+ },
+ {
+  "qid": "L07",
+  "family": "local",
+  "parcel": "P02",
+  "date": "2023-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P02, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2022:UB:hauteur"
+  ],
+  "expected_value": 10,
+  "zone_changed": false
+ },
+ {
+  "qid": "L08",
+  "family": "local",
+  "parcel": "P02",
+  "date": "2023-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P02, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2022:UB:emprise"
+  ],
+  "expected_value": 40,
+  "zone_changed": false
+ },
+ {
+  "qid": "L09",
+  "family": "local",
+  "parcel": "P03",
+  "date": "2020-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P03, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2015:UB:hauteur"
+  ],
+  "expected_value": 9,
+  "zone_changed": true
+ },
+ {
+  "qid": "L10",
+  "family": "local",
+  "parcel": "P03",
+  "date": "2020-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P03, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2015:UB:emprise"
+  ],
+  "expected_value": 50,
+  "zone_changed": true
+ },
+ {
+  "qid": "L11",
+  "family": "local",
+  "parcel": "P03",
+  "date": "2023-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P03, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2022:UA:hauteur"
+  ],
+  "expected_value": 15,
+  "zone_changed": true
+ },
+ {
+  "qid": "L12",
+  "family": "local",
+  "parcel": "P03",
+  "date": "2023-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P03, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2022:UA:emprise"
+  ],
+  "expected_value": 80,
+  "zone_changed": true
+ },
+ {
+  "qid": "L13",
+  "family": "local",
+  "parcel": "P04",
+  "date": "2020-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P04, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2015:UC:hauteur"
+  ],
+  "expected_value": 7,
+  "zone_changed": false
+ },
+ {
+  "qid": "L14",
+  "family": "local",
+  "parcel": "P04",
+  "date": "2020-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P04, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2015:UC:emprise"
+  ],
+  "expected_value": 30,
+  "zone_changed": false
+ },
+ {
+  "qid": "L15",
+  "family": "local",
+  "parcel": "P04",
+  "date": "2023-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P04, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2022:UC:hauteur"
+  ],
+  "expected_value": 7,
+  "zone_changed": false
+ },
+ {
+  "qid": "L16",
+  "family": "local",
+  "parcel": "P04",
+  "date": "2023-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P04, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2022:UC:emprise"
+  ],
+  "expected_value": 30,
+  "zone_changed": false
+ },
+ {
+  "qid": "L17",
+  "family": "local",
+  "parcel": "P05",
+  "date": "2020-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P05, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2015:UC:hauteur"
+  ],
+  "expected_value": 7,
+  "zone_changed": true
+ },
+ {
+  "qid": "L18",
+  "family": "local",
+  "parcel": "P05",
+  "date": "2020-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P05, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2015:UC:emprise"
+  ],
+  "expected_value": 30,
+  "zone_changed": true
+ },
+ {
+  "qid": "L19",
+  "family": "local",
+  "parcel": "P05",
+  "date": "2023-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P05, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2022:UB:hauteur"
+  ],
+  "expected_value": 10,
+  "zone_changed": true
+ },
+ {
+  "qid": "L20",
+  "family": "local",
+  "parcel": "P05",
+  "date": "2023-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P05, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2022:UB:emprise"
+  ],
+  "expected_value": 40,
+  "zone_changed": true
+ },
+ {
+  "qid": "L21",
+  "family": "local",
+  "parcel": "P06",
+  "date": "2020-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P06, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2015:UB:hauteur"
+  ],
+  "expected_value": 9,
+  "zone_changed": false
+ },
+ {
+  "qid": "L22",
+  "family": "local",
+  "parcel": "P06",
+  "date": "2020-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P06, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2015:UB:emprise"
+  ],
+  "expected_value": 50,
+  "zone_changed": false
+ },
+ {
+  "qid": "L23",
+  "family": "local",
+  "parcel": "P06",
+  "date": "2023-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P06, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2022:UB:hauteur"
+  ],
+  "expected_value": 10,
+  "zone_changed": false
+ },
+ {
+  "qid": "L24",
+  "family": "local",
+  "parcel": "P06",
+  "date": "2023-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P06, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2022:UB:emprise"
+  ],
+  "expected_value": 40,
+  "zone_changed": false
+ },
+ {
+  "qid": "L25",
+  "family": "local",
+  "parcel": "P07",
+  "date": "2020-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P07, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2015:UC:hauteur"
+  ],
+  "expected_value": 7,
+  "zone_changed": true
+ },
+ {
+  "qid": "L26",
+  "family": "local",
+  "parcel": "P07",
+  "date": "2020-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P07, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2015:UC:emprise"
+  ],
+  "expected_value": 30,
+  "zone_changed": true
+ },
+ {
+  "qid": "L27",
+  "family": "local",
+  "parcel": "P07",
+  "date": "2023-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P07, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2022:UB:hauteur"
+  ],
+  "expected_value": 10,
+  "zone_changed": true
+ },
+ {
+  "qid": "L28",
+  "family": "local",
+  "parcel": "P07",
+  "date": "2023-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P07, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2022:UB:emprise"
+  ],
+  "expected_value": 40,
+  "zone_changed": true
+ },
+ {
+  "qid": "L29",
+  "family": "local",
+  "parcel": "P08",
+  "date": "2020-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P08, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2015:UA:hauteur"
+  ],
+  "expected_value": 12,
+  "zone_changed": false
+ },
+ {
+  "qid": "L30",
+  "family": "local",
+  "parcel": "P08",
+  "date": "2020-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P08, pour une demande déposée le 2020-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2015:UA:emprise"
+  ],
+  "expected_value": 80,
+  "zone_changed": false
+ },
+ {
+  "qid": "L31",
+  "family": "local",
+  "parcel": "P08",
+  "date": "2023-03-01",
+  "text": "Quelle est la hauteur maximale des constructions sur la parcelle P08, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "hauteur",
+  "expected_ids": [
+   "LOC:PLU_2022:UA:hauteur"
+  ],
+  "expected_value": 15,
+  "zone_changed": false
+ },
+ {
+  "qid": "L32",
+  "family": "local",
+  "parcel": "P08",
+  "date": "2023-03-01",
+  "text": "Quelle est l'emprise au sol maximale des constructions sur la parcelle P08, pour une demande déposée le 2023-03-01 ?",
+  "article_key": "emprise",
+  "expected_ids": [
+   "LOC:PLU_2022:UA:emprise"
+  ],
+  "expected_value": 80,
+  "zone_changed": false
+ }
+]

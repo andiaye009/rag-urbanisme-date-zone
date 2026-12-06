@@ -1,0 +1,25 @@
+{
+  "_note": "Simplified wording of art. R.431-2 of the French Code de l'urbanisme (threshold for compulsory use of an architect by a private individual). Values and dates follow decret n. 2016-1738 of 14 Dec 2016 (150 m2 for permit applications filed from 1 March 2017; 170 m2 before, counted on floor area and on footprint). Version ids are illustrative: replace them with the LEGIARTI ids returned by the Legifrance API.",
+  "versions": [
+    {
+      "chunk_id": "NAT:R431-2@2012-03-01",
+      "source": "national",
+      "article": "R.431-2",
+      "valid_from": "2012-03-01",
+      "valid_to": "2017-03-01",
+      "value": 170,
+      "unit": "m2",
+      "text": "Code de l'urbanisme, article R.431-2 (version simplifiée). Une personne physique qui édifie ou modifie pour elle-même une construction n'est pas tenue de recourir à un architecte pour un permis de construire lorsque la surface de plancher et l'emprise au sol de la construction ne dépassent pas 170 m2. Au-delà de cette surface, le recours à un architecte est obligatoire."
+    },
+    {
+      "chunk_id": "NAT:R431-2@2017-03-01",
+      "source": "national",
+      "article": "R.431-2",
+      "valid_from": "2017-03-01",
+      "valid_to": null,
+      "value": 150,
+      "unit": "m2",
+      "text": "Code de l'urbanisme, article R.431-2 (version simplifiée). Une personne physique qui édifie ou modifie pour elle-même une construction n'est pas tenue de recourir à un architecte pour un permis de construire lorsque la surface de plancher de la construction ne dépasse pas 150 m2. Au-delà de cette surface, le recours à un architecte est obligatoire."
+    }
+  ]
+}

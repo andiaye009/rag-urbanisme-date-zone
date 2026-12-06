@@ -1,0 +1,137 @@
+{
+ "_note": "SYNTHETIC local regulation (one chunk = one article of one zone of one plan version).",
+ "articles": [
+  {
+   "chunk_id": "LOC:PLU_2015:UA:hauteur",
+   "source": "local",
+   "plan_id": "PLU_2015",
+   "zone": "UA",
+   "rule": "hauteur",
+   "article": "UA 10",
+   "value": 12,
+   "unit": "m",
+   "text": "Règlement du plan local d'urbanisme PLU 2015, zone UA, article UA 10 : Hauteur maximale des constructions. La hauteur maximale des constructions est fixée à 12 m à l'égout du toit."
+  },
+  {
+   "chunk_id": "LOC:PLU_2015:UA:emprise",
+   "source": "local",
+   "plan_id": "PLU_2015",
+   "zone": "UA",
+   "rule": "emprise",
+   "article": "UA 9",
+   "value": 80,
+   "unit": "%",
+   "text": "Règlement du plan local d'urbanisme PLU 2015, zone UA, article UA 9 : Emprise au sol des constructions. L'emprise au sol des constructions ne peut excéder 80 % de la superficie du terrain."
+  },
+  {
+   "chunk_id": "LOC:PLU_2015:UB:hauteur",
+   "source": "local",
+   "plan_id": "PLU_2015",
+   "zone": "UB",
+   "rule": "hauteur",
+   "article": "UB 10",
+   "value": 9,
+   "unit": "m",
+   "text": "Règlement du plan local d'urbanisme PLU 2015, zone UB, article UB 10 : Hauteur maximale des constructions. La hauteur maximale des constructions est fixée à 9 m à l'égout du toit."
+  },
+  {
+   "chunk_id": "LOC:PLU_2015:UB:emprise",
+   "source": "local",
+   "plan_id": "PLU_2015",
+   "zone": "UB",
+   "rule": "emprise",
+   "article": "UB 9",
+   "value": 50,
+   "unit": "%",
+   "text": "Règlement du plan local d'urbanisme PLU 2015, zone UB, article UB 9 : Emprise au sol des constructions. L'emprise au sol des constructions ne peut excéder 50 % de la superficie du terrain."
+  },
+  {
+   "chunk_id": "LOC:PLU_2015:UC:hauteur",
+   "source": "local",
+   "plan_id": "PLU_2015",
+   "zone": "UC",
+   "rule": "hauteur",
+   "article": "UC 10",
+   "value": 7,
+   "unit": "m",
+   "text": "Règlement du plan local d'urbanisme PLU 2015, zone UC, article UC 10 : Hauteur maximale des constructions. La hauteur maximale des constructions est fixée à 7 m à l'égout du toit."
+  },
+  {
+   "chunk_id": "LOC:PLU_2015:UC:emprise",
+   "source": "local",
+   "plan_id": "PLU_2015",
+   "zone": "UC",
+   "rule": "emprise",
+   "article": "UC 9",
+   "value": 30,
+   "unit": "%",
+   "text": "Règlement du plan local d'urbanisme PLU 2015, zone UC, article UC 9 : Emprise au sol des constructions. L'emprise au sol des constructions ne peut excéder 30 % de la superficie du terrain."
+  },
+  {
+   "chunk_id": "LOC:PLU_2022:UA:hauteur",
+   "source": "local",
+   "plan_id": "PLU_2022",
+   "zone": "UA",
+   "rule": "hauteur",
+   "article": "UA 10",
+   "value": 15,
+   "unit": "m",
+   "text": "Règlement du plan local d'urbanisme PLU 2022, zone UA, article UA 10 : Hauteur maximale des constructions. La hauteur maximale des constructions est fixée à 15 m à l'égout du toit."
+  },
+  {
+   "chunk_id": "LOC:PLU_2022:UA:emprise",
+   "source": "local",
+   "plan_id": "PLU_2022",
+   "zone": "UA",
+   "rule": "emprise",
+   "article": "UA 9",
+   "value": 80,
+   "unit": "%",
+   "text": "Règlement du plan local d'urbanisme PLU 2022, zone UA, article UA 9 : Emprise au sol des constructions. L'emprise au sol des constructions ne peut excéder 80 % de la superficie du terrain."
+  },
+  {
+   "chunk_id": "LOC:PLU_2022:UB:hauteur",
+   "source": "local",
+   "plan_id": "PLU_2022",
+   "zone": "UB",
+   "rule": "hauteur",
+   "article": "UB 10",
+   "value": 10,
+   "unit": "m",
+   "text": "Règlement du plan local d'urbanisme PLU 2022, zone UB, article UB 10 : Hauteur maximale des constructions. La hauteur maximale des constructions est fixée à 10 m à l'égout du toit."
+  },
+  {
+   "chunk_id": "LOC:PLU_2022:UB:emprise",
+   "source": "local",
+   "plan_id": "PLU_2022",
+   "zone": "UB",
+   "rule": "emprise",
+   "article": "UB 9",
+   "value": 40,
+   "unit": "%",
+   "text": "Règlement du plan local d'urbanisme PLU 2022, zone UB, article UB 9 : Emprise au sol des constructions. L'emprise au sol des constructions ne peut excéder 40 % de la superficie du terrain."
+  },
+  {
+   "chunk_id": "LOC:PLU_2022:UC:hauteur",
+   "source": "local",
+   "plan_id": "PLU_2022",
+   "zone": "UC",
+   "rule": "hauteur",
+   "article": "UC 10",
+   "value": 7,
+   "unit": "m",
+   "text": "Règlement du plan local d'urbanisme PLU 2022, zone UC, article UC 10 : Hauteur maximale des constructions. La hauteur maximale des constructions est fixée à 7 m à l'égout du toit."
+  },
+  {
+   "chunk_id": "LOC:PLU_2022:UC:emprise",
+   "source": "local",
+   "plan_id": "PLU_2022",
+   "zone": "UC",
+   "rule": "emprise",
+   "article": "UC 9",
+   "value": 30,
+   "unit": "%",
+   "text": "Règlement du plan local d'urbanisme PLU 2022, zone UC, article UC 9 : Emprise au sol des constructions. L'emprise au sol des constructions ne peut excéder 30 % de la superficie du terrain."
+  }
+ ]
+}
